@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of ernestdefoe/hot-seat.** Not for installation: use [Packagist](https://packagist.org/packages/ernestdefoe/hot-seat) or the [upstream repository](https://github.com/ernestdefoe/hot-seat).
 
-**0** versions archived · Latest: [`1.0.0`](https://github.com/flarchive/ernestdefoe-hot-seat/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0`
+**1** versions archived · Latest: [`1.0.0`](https://github.com/flarchive/ernestdefoe-hot-seat/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0.0` | 2026-12-17 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-hot-seat/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/ernestdefoe-hot-seat.json](https://github.com/flarchive/archive-index/blob/main/packages/ernestdefoe-hot-seat.json)
 
