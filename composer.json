@@ -1,0 +1,95 @@
+{
+    "name": "ernestdefoe/hot-seat",
+    "description": "Opt-in roast events for Flarum 2: a guest of honor, a panel, heckles and awards, with consent, tap out and moderation built in.",
+    "keywords": [
+        "flarum",
+        "flarum-extension",
+        "roast",
+        "community",
+        "events",
+        "fun"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ernest Defoe",
+            "email": "ernestdefoe@gmail.com"
+        }
+    ],
+    "homepage": "https://ernestdefoe.online",
+    "funding": [
+        {
+            "type": "other",
+            "url": "https://buymeacoffee.com/ernestdefoe"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "flarum/core": "^2.0"
+    },
+    "require-dev": {
+        "ernestdefoe/flarum-dev-kit": "^1.0",
+        "flarum/phpstan": "^2.0",
+        "flarum/testing": "^2.0",
+        "phpstan/phpstan-strict-rules": "^2.0"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://git.ernestdefoe.online/api/packages/ernestdefoe/composer"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "ErnestDefoe\\HotSeat\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ErnestDefoe\\HotSeat\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Hot Seat",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-fire",
+                "backgroundColor": "#c8371e",
+                "color": "#ffffff"
+            },
+            "optional-dependencies": [
+                "flarum/suspend"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": false
+        }
+    },
+    "scripts": {
+        "test": [
+            "@test:unit",
+            "@test:integration"
+        ],
+        "test:unit": "phpunit -c tests/phpunit.unit.xml",
+        "test:integration": "phpunit -c tests/phpunit.integration.xml",
+        "test:setup": "@php tests/integration/setup.php",
+        "analyse:phpstan": "phpstan analyse"
+    },
+    "scripts-descriptions": {
+        "test": "Runs all tests.",
+        "test:unit": "Runs the unit tests.",
+        "test:integration": "Runs all integration tests.",
+        "test:setup": "Sets up a database for use with integration tests. Execute this only once.",
+        "analyse:phpstan": "Run static analysis"
+    },
+    "minimum-stability": "beta",
+    "prefer-stable": true,
+    "suggest": {
+        "flarum/suspend": "Members suspended recently can't take part in a Hot Seat."
+    }
+}
